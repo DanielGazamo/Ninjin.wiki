@@ -2,7 +2,7 @@ Acts as a Ladder. Every later group gets the perms of the previous groups e.g. C
 
 Default:
 Guest
-
+---
 ----- Access Ranks ----- 
 Raid Team (Given to members of The Official Raid Team & confirmed by High-Captain or Captain.)
 	- Join locked channel, kick
